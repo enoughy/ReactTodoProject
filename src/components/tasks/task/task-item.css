@@ -1,0 +1,31 @@
+.task {
+  width: 80%;
+  display: grid;
+  grid-template-columns: 50px 1fr 50px;
+  align-items: center;
+  padding-bottom: 16px;
+  margin-bottom: 12px;
+  border-bottom: 2px solid var(--gray-color);
+}
+.checkbox {
+  width: 30px;
+  height: 30px;
+}
+.text {
+  font-size: 30px;
+  margin: 0;
+  margin-left: 30px;
+  text-decoration-line: line-through;
+}
+.delete {
+  width: 30px;
+  height: 30px;
+  justify-self: end;
+  background-color: white;
+  border: 1px solid var(--dark-color);
+
+  transition: background-color 0.2s;
+}
+.delete:hover {
+  background-color: var(--primary-color);
+}

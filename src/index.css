@@ -1,0 +1,18 @@
+:root {
+  --bg-color: #fff9f2;
+  --bg-color-light: #fff;
+  --gray-color: #ebebeb;
+  --dark-color: #101717;
+  --text-color-light: #fff;
+  --text-color-dark: #101717;
+  --primary-color: #fc7c0f;
+  --primary-color-light: #9b78fa;
+  --primary-color-green: #209b78;
+  --primary-color-green-light: #37a586;
+  --font: "Manrope", Arial, sans-serif;
+}
+body {
+  font-family: var(--font);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}

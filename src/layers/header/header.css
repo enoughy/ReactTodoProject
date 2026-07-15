@@ -1,0 +1,11 @@
+.header {
+  height: 80px;
+  background-color: var(--dark-color);
+  border-radius: 10px;
+}
+h2 {
+  text-align: left;
+  padding-left: 60px;
+  padding-top: 20px;
+  color: var(--text-color-light);
+}
